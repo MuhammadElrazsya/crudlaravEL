@@ -11,7 +11,8 @@ class Perbaikan extends Model
 
     protected $fillable = [
         'nama_alat',
-        'kerusakan',
-        'tanggal',
+        'kondisi',
+        'lokasi',
+        'tanggal_perbaikan',
     ];
 }
